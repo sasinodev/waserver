@@ -27,7 +27,7 @@ app.use(express.json());
 
 const PORT = process.env.PORT || 31000;
 const AUTH_DIR = process.env.AUTH_DIR || './auth_info_baileys';
-let WEBHOOK_URL = process.env.WEBHOOK_URL || 'http://127.0.0.1/mod/api/whatsapp_ai_webhook.php';
+let WEBHOOK_URL = process.env.WEBHOOK_URL || 'https://modularconstruction.co.id/api/whatsapp_ai_webhook.php';
 
 const CONFIG_PATH = path.join(__dirname, 'config.json');
 
